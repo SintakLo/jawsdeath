@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAWSDEATH ROCKSTAR — Official Streetwear &amp; Punk Couture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <span class="preloader-brand">JAWSDEATH</span>
+      <span class="preloader-sub">ROCKSTAR // EST. 2026</span>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+    </div>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <span>FREE SHIPPING SE-INDONESIA MIN. BELANJA RP 750.000 &mdash; LIMITED DROP VOL. 04 LIVE NOW</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#hero" class="nav-logo magnetic">
+        <img src="assets/logo.png" alt="Jawsdeath Rockstar Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-main">JAWSDEATH</span>
+          <span class="logo-tag">ROCKSTAR</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalog" class="nav-link magnetic" data-filter="all">SHOP ALL</a>
+        <a href="#catalog" class="nav-link magnetic" data-filter="outerwear">OUTERWEAR</a>
+        <a href="#catalog" class="nav-link magnetic" data-filter="tees">TEES</a>
+        <a href="#catalog" class="nav-link magnetic" data-filter="headwear">HEADWEAR</a>
+        <a href="#lookbook" class="nav-link magnetic">LOOKBOOK</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn magnetic" id="searchToggle" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+        </button>
+        <button class="cart-btn magnetic" id="cartToggle" aria-label="Cart">
+          <span>BAG</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="search-inner">
+        <input type="text" id="searchInput" placeholder="CARI JAKET, KAOS, TRUCKER CAP..." autocomplete="off" />
+        <button id="searchClose" aria-label="Close Search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1800&q=80" alt="Jawsdeath Rockstar Hero" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">DROP 04 // NOCTURNAL REBELLION</div>
+      <h1 class="hero-title">
+        <span class="line reveal-up">WEAR THE</span>
+        <span class="line accent reveal-up">RIOT.</span>
+      </h1>
+      <p class="hero-desc reveal-up">
+        Siluet streetwear ekstrem, grafis punk-rock, dan material heavy-weight untuk mereka yang menolak tunduk.
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="#catalog" class="btn btn-primary magnetic">EXPLORE CATALOG</a>
+        <a href="#lookbook" class="btn btn-outline magnetic">VIEW LOOKBOOK</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Kinetic Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>JAWSDEATH ROCKSTAR</span>
+      <span class="dot">&#9733;</span>
+      <span>PUNK COUTURE</span>
+      <span class="dot">&#9733;</span>
+      <span>HEAVYWEIGHT TEES</span>
+      <span class="dot">&#9733;</span>
+      <span>DISTRESSED LEATHER</span>
+      <span class="dot">&#9733;</span>
+      <span>TRUCKER CAPS</span>
+      <span class="dot">&#9733;</span>
+      <span>JAWSDEATH ROCKSTAR</span>
+      <span class="dot">&#9733;</span>
+      <span>PUNK COUTURE</span>
+      <span class="dot">&#9733;</span>
+      <span>HEAVYWEIGHT TEES</span>
+      <span class="dot">&#9733;</span>
+      <span>DISTRESSED LEATHER</span>
+      <span class="dot">&#9733;</span>
+      <span>TRUCKER CAPS</span>
+      <span class="dot">&#9733;</span>
+    </div>
+  </div>
+
+  <!-- Category Showcase (Von Dutch Style Grid) -->
+  <section class="categories section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <span class="eyebrow">CURATED DIVISIONS</span>
+          <h2 class="section-title">SHOP BY CATEGORY</h2>
+        </div>
+        <p class="section-sub">Pilih armor harianmu dari lini utama Jawsdeath Rockstar.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#catalog" class="cat-card cat-large reveal-up" data-filter="outerwear">
+          <img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=1000&q=80" alt="Outerwear" loading="lazy" />
+          <div class="cat-overlay">
+            <span class="cat-count">12 ITEMS</span>
+            <h3>OUTERWEAR &amp; JACKETS</h3>
+            <span class="cat-link">SHOP NOW &rarr;</span>
+          </div>
+        </a>
+
+        <a href="#catalog" class="cat-card reveal-up" data-filter="tees">
+          <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80" alt="Graphic Tees" loading="lazy" />
+          <div class="cat-overlay">
+            <span class="cat-count">18 ITEMS</span>
+            <h3>GRAPHIC TEES</h3>
+            <span class="cat-link">SHOP NOW &rarr;</span>
+          </div>
+        </a>
+
+        <a href="#catalog" class="cat-card reveal-up" data-filter="headwear">
+          <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80" alt="Headwear" loading="lazy" />
+          <div class="cat-overlay">
+            <span class="cat-count">09 ITEMS</span>
+            <h3>TRUCKER &amp; CAPS</h3>
+            <span class="cat-link">SHOP NOW &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Product Catalog (Von Dutch E-Commerce Placement) -->
+  <section class="catalog section-pad" id="catalog">
+    <div class="container">
+      <div class="catalog-top reveal-up">
+        <div>
+          <span class="eyebrow">NEW ARRIVALS // VOL. 04</span>
+          <h2 class="section-title">THE ROCKSTAR CATALOG</h2>
+        </div>
+
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-filter="all">ALL</button>
+          <button class="filter-btn" data-filter="outerwear">OUTERWEAR</button>
+          <button class="filter-btn" data-filter="tees">TEES</button>
+          <button class="filter-btn" data-filter="headwear">HEADWEAR</button>
+          <button class="filter-btn" data-filter="accessories">ACCESSORIES</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook Split Section (Noomo Motion Feel) -->
+  <section class="lookbook section-pad" id="lookbook">
+    <div class="container lookbook-grid">
+      <div class="lookbook-media reveal-up">
+        <div class="lookbook-frame">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80" alt="Lookbook 2026" loading="lazy" />
+        </div>
+        <div class="lookbook-float-tag">ARCHIVE // 26</div>
+      </div>
+
+      <div class="lookbook-content reveal-up">
+        <span class="eyebrow">EDITORIAL CAMPAIGN</span>
+        <h2 class="section-title">BUILT FOR THE STAGE &amp; THE STREETS</h2>
+        <p class="lookbook-text">
+          Terinspirasi dari kultur garage rock, motor kustom, dan panggung underground Bandung. Setiap potongan Jawsdeath Rockstar diproduksi terbatas dengan detail bordir rantai, washed-acid finish, dan hardware metalik.
+        </p>
+        <ul class="lookbook-specs">
+          <li><span>01</span> 280 GSM Heavyweight Combed Cotton</li>
+          <li><span>02</span> Custom Distressed &amp; Vintage Wash</li>
+          <li><span>03</span> Limited Numbered Batch Production</li>
+        </ul>
+        <a href="#catalog" class="btn btn-primary magnetic">SHOP THE COLLECTION</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container newsletter-inner reveal-up">
+      <div class="newsletter-copy">
+        <span class="eyebrow">JOIN THE SYNDICATE</span>
+        <h2>DAPATKAN AKSES EARLY DROP &amp; SECRET RESTOCK</h2>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="MASUKKAN EMAIL KAMU..." required />
+        <button type="submit" class="btn btn-primary magnetic">SUBSCRIBE</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <img src="assets/logo.png" alt="Jawsdeath Rockstar Logo" class="logo-img" />
+          <div class="logo-text">
+            <span class="logo-main">JAWSDEATH</span>
+            <span class="logo-tag">ROCKSTAR</span>
+          </div>
+        </div>
+        <p>Independent Streetwear &amp; Punk Couture House based in Bandung. Crafted for rebels, worn worldwide.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>SHOP</h4>
+        <a href="#catalog">New Arrivals</a>
+        <a href="#catalog">Outerwear</a>
+        <a href="#catalog">Graphic Tees</a>
+        <a href="#catalog">Trucker Caps</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>INFO</h4>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Shipping &amp; Returns</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>SOCIALS</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 JAWSDEATH ROCKSTAR. ALL RIGHTS RESERVED.</span>
+      <span>BANDUNG, INDONESIA</span>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3>YOUR BAG (<span id="drawerCount">0</span>)</h3>
+      <button class="close-btn" id="cartClose">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItems">
+      <div class="cart-empty">Bag kamu masih kosong.</div>
+    </div>
+    <div class="drawer-footer">
+      <div class="cart-subtotal">
+        <span>SUBTOTAL</span>
+        <strong id="cartSubtotal">Rp 0</strong>
+      </div>
+      <button class="btn btn-primary btn-full magnetic" id="checkoutBtn">PROCEED TO CHECKOUT</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quickViewModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-grid" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
